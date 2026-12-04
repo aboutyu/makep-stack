@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "makep",
+  "version": "0.1.0",
+  "description": "Evidence-driven engineering playbooks for Claude Code and Codex.",
+  "author": {
+    "name": "유태훈"
+  },
+  "repository": "https://github.com/aboutyu/makep-stack",
+  "license": "MIT"
+}

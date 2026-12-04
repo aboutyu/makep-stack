@@ -1,0 +1,18 @@
+{
+  "name": "makep-stack",
+  "owner": {
+    "name": "유태훈"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Shared makep engineering playbooks for Claude Code and Codex."
+  },
+  "plugins": [
+    {
+      "name": "makep",
+      "source": "./plugins/makep",
+      "version": "0.1.0",
+      "description": "Evidence-driven engineering playbooks for Claude Code and Codex."
+    }
+  ]
+}

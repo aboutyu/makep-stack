@@ -1,0 +1,20 @@
+{
+  "name": "makep-stack",
+  "interface": {
+    "displayName": "makep-stack"
+  },
+  "plugins": [
+    {
+      "name": "makep",
+      "source": {
+        "source": "local",
+        "path": "./plugins/makep"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
