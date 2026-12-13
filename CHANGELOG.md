@@ -26,8 +26,3 @@ makep의 바뀐 규칙을 버전별로 적습니다. 각 릴리스는 `v<버전>
 - **동작 변경** 에이전트는 작업과 연관된 테스트만 실행하고, 추가 검증은 실행 명령을 제공해
   작업자에게 요청한다.
 - **동작 변경** 코드 주석과 docstring에 변경 히스토리·파라미터 설명을 쓰지 않는다.
-
-## 0.1.0 - 2026-12-05
-
-- Claude Code와 Codex에서 함께 쓰는 첫 릴리스. run, investigate, bugfix, feature, refactor,
-  perf, evals 플레이북과 공통 workflow.md.
