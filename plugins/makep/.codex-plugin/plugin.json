@@ -1,6 +1,6 @@
 {
   "name": "makep",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Evidence-driven engineering playbooks for Claude Code and Codex.",
   "author": {
     "name": "유태훈"
