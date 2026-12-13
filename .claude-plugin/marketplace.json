@@ -4,14 +4,14 @@
     "name": "유태훈"
   },
   "metadata": {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "Shared makep engineering playbooks for Claude Code and Codex."
   },
   "plugins": [
     {
       "name": "makep",
       "source": "./plugins/makep",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Evidence-driven engineering playbooks for Claude Code and Codex."
     }
   ]
